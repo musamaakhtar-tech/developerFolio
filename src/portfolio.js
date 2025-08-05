@@ -34,10 +34,7 @@ const socialMediaLinks = {
   github: "https://github.com/musamaakhtar-tech",
   linkedin: "https://www.linkedin.com/in/m-usama537",
   gmail: "musamaakhtar63@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
   facebook: "https://www.facebook.com/musamaakhtar.tech",
-  medium: "https://medium.com/@UACodeHorizon",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -192,7 +189,7 @@ const bigProjects = {
       projectDesc: "A gaming store platform developed for the Pakistani gaming community, focusing on UI design, database management, and user engagement.",
       footerLink: [
         {
-          name: "View Project (GitHub / Live Link)",
+          name: "View Project (GitHub)",
           url: "https://github.com/musamaakhtar-tech/FYP-NexGen-Arcade" // Replace with actual link
         }
       ]
